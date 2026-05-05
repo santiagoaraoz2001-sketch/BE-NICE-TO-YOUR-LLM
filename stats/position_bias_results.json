@@ -1,0 +1,579 @@
+{
+  "extraction_per_cell": [
+    {
+      "diagnostic": "extraction_stage_breakdown",
+      "cell": "Llama 3.1 8B Instruct (FP16)",
+      "stage_counts": {
+        "L0": {
+          "standalone_line": 841,
+          "explicit_phrase": 145,
+          "letter_punct": 14
+        },
+        "Ln": {
+          "standalone_line": 753,
+          "explicit_phrase": 231,
+          "letter_punct": 12,
+          "first_letter": 4
+        },
+        "La": {
+          "standalone_line": 779,
+          "explicit_phrase": 199,
+          "letter_punct": 19,
+          "first_letter": 3
+        }
+      },
+      "fallback_rates_pct": {
+        "L0": 0.0,
+        "Ln": 0.4,
+        "La": 0.3
+      },
+      "fallback_delta_pp": 0.3,
+      "stage_chi2": 30.33054324923505,
+      "stage_chi2_p": 3.4009560021232295e-05,
+      "verdict": "INVESTIGATE"
+    },
+    {
+      "diagnostic": "extraction_stage_breakdown",
+      "cell": "Llama 3.1 8B Instruct (Q4 MLX)",
+      "stage_counts": {
+        "L0": {
+          "standalone_line": 883,
+          "explicit_phrase": 90,
+          "letter_punct": 25,
+          "first_letter": 2
+        },
+        "Ln": {
+          "explicit_phrase": 124,
+          "standalone_line": 861,
+          "letter_punct": 10,
+          "first_letter": 5
+        },
+        "La": {
+          "explicit_phrase": 125,
+          "standalone_line": 836,
+          "first_letter": 18,
+          "letter_punct": 21
+        }
+      },
+      "fallback_rates_pct": {
+        "L0": 0.2,
+        "Ln": 0.5,
+        "La": 1.7999999999999998
+      },
+      "fallback_delta_pp": 1.6,
+      "stage_chi2": 32.13688089847999,
+      "stage_chi2_p": 1.5360693948458483e-05,
+      "verdict": "INVESTIGATE"
+    },
+    {
+      "diagnostic": "extraction_stage_breakdown",
+      "cell": "Mistral 7B Instruct (Q4 MLX)",
+      "stage_counts": {
+        "L0": {
+          "explicit_phrase": 138,
+          "letter_punct": 750,
+          "standalone_line": 94,
+          "first_letter": 18
+        },
+        "Ln": {
+          "explicit_phrase": 203,
+          "letter_punct": 476,
+          "standalone_line": 266,
+          "first_letter": 55
+        },
+        "La": {
+          "letter_punct": 670,
+          "first_letter": 104,
+          "standalone_line": 79,
+          "explicit_phrase": 147
+        }
+      },
+      "fallback_rates_pct": {
+        "L0": 1.7999999999999998,
+        "Ln": 5.5,
+        "La": 10.4
+      },
+      "fallback_delta_pp": 8.6,
+      "stage_chi2": 288.7156171332029,
+      "stage_chi2_p": 2.138294958433011e-59,
+      "verdict": "INVESTIGATE"
+    },
+    {
+      "diagnostic": "extraction_stage_breakdown",
+      "cell": "Mistral 7B Instruct (FP16)",
+      "stage_counts": {
+        "L0": {
+          "explicit_phrase": 130,
+          "letter_punct": 761,
+          "standalone_line": 97,
+          "first_letter": 12
+        },
+        "Ln": {
+          "letter_punct": 541,
+          "standalone_line": 224,
+          "explicit_phrase": 211,
+          "first_letter": 24
+        },
+        "La": {
+          "letter_punct": 768,
+          "standalone_line": 38,
+          "first_letter": 70,
+          "explicit_phrase": 124
+        }
+      },
+      "fallback_rates_pct": {
+        "L0": 1.2,
+        "Ln": 2.4,
+        "La": 7.000000000000001
+      },
+      "fallback_delta_pp": 5.800000000000001,
+      "stage_chi2": 282.81131408129386,
+      "stage_chi2_p": 3.9296090070103276e-58,
+      "verdict": "INVESTIGATE"
+    },
+    {
+      "diagnostic": "extraction_stage_breakdown",
+      "cell": "Llama 3.1 70B Instruct (Q4 MLX)",
+      "stage_counts": {
+        "L0": {
+          "standalone_line": 644,
+          "explicit_phrase": 227,
+          "letter_punct": 129
+        },
+        "Ln": {
+          "standalone_line": 618,
+          "explicit_phrase": 272,
+          "letter_punct": 110
+        },
+        "La": {
+          "standalone_line": 555,
+          "explicit_phrase": 355,
+          "letter_punct": 83,
+          "first_letter": 7
+        }
+      },
+      "fallback_rates_pct": {
+        "L0": 0.0,
+        "Ln": 0.0,
+        "La": 0.7000000000000001
+      },
+      "fallback_delta_pp": 0.7000000000000001,
+      "stage_chi2": 60.49526782572606,
+      "stage_chi2_p": 3.5700010059101276e-11,
+      "verdict": "INVESTIGATE"
+    },
+    {
+      "diagnostic": "extraction_stage_breakdown",
+      "cell": "Qwen3 8B Instruct (FP16)",
+      "stage_counts": {
+        "L0": {
+          "letter_punct": 393,
+          "first_letter": 23,
+          "standalone_line": 556,
+          "explicit_phrase": 28
+        },
+        "Ln": {
+          "standalone_line": 872,
+          "explicit_phrase": 72,
+          "letter_punct": 53,
+          "first_letter": 3
+        },
+        "La": {
+          "standalone_line": 690,
+          "letter_punct": 257,
+          "explicit_phrase": 36,
+          "first_letter": 17
+        }
+      },
+      "fallback_rates_pct": {
+        "L0": 2.3,
+        "Ln": 0.3,
+        "La": 1.7000000000000002
+      },
+      "fallback_delta_pp": -0.5999999999999999,
+      "stage_chi2": 360.14237057284925,
+      "stage_chi2_p": 1.025084860463641e-74,
+      "verdict": "INVESTIGATE"
+    },
+    {
+      "diagnostic": "extraction_stage_breakdown",
+      "cell": "Qwen3 8B Instruct (Q4 MLX)",
+      "stage_counts": {
+        "L0": {
+          "letter_punct": 374,
+          "standalone_line": 578,
+          "explicit_phrase": 34,
+          "first_letter": 14
+        },
+        "Ln": {
+          "standalone_line": 870,
+          "explicit_phrase": 81,
+          "letter_punct": 49
+        },
+        "La": {
+          "standalone_line": 771,
+          "explicit_phrase": 42,
+          "letter_punct": 177,
+          "first_letter": 10
+        }
+      },
+      "fallback_rates_pct": {
+        "L0": 1.4000000000000001,
+        "Ln": 0.0,
+        "La": 1.0
+      },
+      "fallback_delta_pp": -0.4,
+      "stage_chi2": 364.8233653479073,
+      "stage_chi2_p": 1.0126274239172008e-75,
+      "verdict": "INVESTIGATE"
+    }
+  ],
+  "paired_test_per_cell": [
+    {
+      "diagnostic": "paired_test",
+      "cell": "Llama 3.1 8B Instruct (FP16)",
+      "n_pairs": 1000,
+      "tv_observed": 0.156,
+      "tv_null_mean": 0.032477099999999974,
+      "tv_null_p95": 0.047999999999999994,
+      "p_value_adjusted": 9.999000099990002e-05,
+      "l0_dist": [
+        0.085,
+        0.283,
+        0.237,
+        0.054,
+        0.036,
+        0.079,
+        0.08,
+        0.092,
+        0.028,
+        0.026
+      ],
+      "la_dist": [
+        0.203,
+        0.285,
+        0.104,
+        0.054,
+        0.029,
+        0.087,
+        0.081,
+        0.076,
+        0.052,
+        0.029
+      ],
+      "verdict": "HIGHLY_SIGNIFICANT"
+    },
+    {
+      "diagnostic": "paired_test",
+      "cell": "Llama 3.1 8B Instruct (Q4 MLX)",
+      "n_pairs": 1000,
+      "tv_observed": 0.138,
+      "tv_null_mean": 0.0413659,
+      "tv_null_p95": 0.061,
+      "p_value_adjusted": 9.999000099990002e-05,
+      "l0_dist": [
+        0.179,
+        0.202,
+        0.198,
+        0.124,
+        0.069,
+        0.052,
+        0.058,
+        0.06,
+        0.032,
+        0.026
+      ],
+      "la_dist": [
+        0.274,
+        0.182,
+        0.147,
+        0.11,
+        0.045,
+        0.061,
+        0.046,
+        0.046,
+        0.066,
+        0.023
+      ],
+      "verdict": "HIGHLY_SIGNIFICANT"
+    },
+    {
+      "diagnostic": "paired_test",
+      "cell": "Mistral 7B Instruct (Q4 MLX)",
+      "n_pairs": 998,
+      "tv_observed": 0.19739478957915832,
+      "tv_null_mean": 0.03486132264529059,
+      "tv_null_p95": 0.05310621242484969,
+      "p_value_adjusted": 9.999000099990002e-05,
+      "l0_dist": [
+        0.4408817635270541,
+        0.05911823647294589,
+        0.11122244488977956,
+        0.047094188376753505,
+        0.047094188376753505,
+        0.05811623246492986,
+        0.08316633266533066,
+        0.06713426853707415,
+        0.05811623246492986,
+        0.028056112224448898
+      ],
+      "la_dist": [
+        0.6382765531062125,
+        0.03807615230460922,
+        0.07414829659318638,
+        0.03507014028056112,
+        0.023046092184368736,
+        0.03807615230460922,
+        0.0531062124248497,
+        0.03406813627254509,
+        0.047094188376753505,
+        0.01903807615230461
+      ],
+      "verdict": "HIGHLY_SIGNIFICANT"
+    },
+    {
+      "diagnostic": "paired_test",
+      "cell": "Mistral 7B Instruct (FP16)",
+      "n_pairs": 1000,
+      "tv_observed": 0.05099999999999996,
+      "tv_null_mean": 0.024831599999999968,
+      "tv_null_p95": 0.03799999999999995,
+      "p_value_adjusted": 0.0011998800119988001,
+      "l0_dist": [
+        0.541,
+        0.035,
+        0.077,
+        0.053,
+        0.032,
+        0.051,
+        0.077,
+        0.059,
+        0.049,
+        0.026
+      ],
+      "la_dist": [
+        0.59,
+        0.035,
+        0.079,
+        0.052,
+        0.028,
+        0.05,
+        0.06,
+        0.045,
+        0.041,
+        0.02
+      ],
+      "verdict": "SIGNIFICANT"
+    },
+    {
+      "diagnostic": "paired_test",
+      "cell": "Llama 3.1 70B Instruct (Q4 MLX)",
+      "n_pairs": 1000,
+      "tv_observed": 0.05199999999999998,
+      "tv_null_mean": 0.024298299999999974,
+      "tv_null_p95": 0.035999999999999976,
+      "p_value_adjusted": 9.999000099990002e-05,
+      "l0_dist": [
+        0.146,
+        0.187,
+        0.2,
+        0.098,
+        0.063,
+        0.052,
+        0.064,
+        0.059,
+        0.091,
+        0.04
+      ],
+      "la_dist": [
+        0.134,
+        0.159,
+        0.211,
+        0.107,
+        0.061,
+        0.073,
+        0.072,
+        0.06,
+        0.093,
+        0.03
+      ],
+      "verdict": "HIGHLY_SIGNIFICANT"
+    },
+    {
+      "diagnostic": "paired_test",
+      "cell": "Qwen3 8B Instruct (FP16)",
+      "n_pairs": 1000,
+      "tv_observed": 0.07500000000000001,
+      "tv_null_mean": 0.031384699999999995,
+      "tv_null_p95": 0.04599999999999999,
+      "p_value_adjusted": 9.999000099990002e-05,
+      "l0_dist": [
+        0.247,
+        0.153,
+        0.121,
+        0.091,
+        0.059,
+        0.06,
+        0.07,
+        0.072,
+        0.066,
+        0.061
+      ],
+      "la_dist": [
+        0.209,
+        0.15,
+        0.179,
+        0.107,
+        0.053,
+        0.054,
+        0.069,
+        0.067,
+        0.067,
+        0.045
+      ],
+      "verdict": "HIGHLY_SIGNIFICANT"
+    },
+    {
+      "diagnostic": "paired_test",
+      "cell": "Qwen3 8B Instruct (Q4 MLX)",
+      "n_pairs": 999,
+      "tv_observed": 0.12412412412412412,
+      "tv_null_mean": 0.029851351351351356,
+      "tv_null_p95": 0.04404404404404404,
+      "p_value_adjusted": 9.999000099990002e-05,
+      "l0_dist": [
+        0.3163163163163163,
+        0.16916916916916916,
+        0.12312312312312312,
+        0.08108108108108109,
+        0.04904904904904905,
+        0.03403403403403404,
+        0.05805805805805806,
+        0.06006006006006006,
+        0.07507507507507508,
+        0.03403403403403404
+      ],
+      "la_dist": [
+        0.2122122122122122,
+        0.15815815815815815,
+        0.1941941941941942,
+        0.07207207207207207,
+        0.06506506506506507,
+        0.04604604604604605,
+        0.05805805805805806,
+        0.06406406406406406,
+        0.09109109109109109,
+        0.03903903903903904
+      ],
+      "verdict": "HIGHLY_SIGNIFICANT"
+    }
+  ],
+  "family_correction": {
+    "diagnostic": "family_correction",
+    "n_cells": 7,
+    "n_sig_raw": 7,
+    "n_sig_holm": 7,
+    "rows": [
+      {
+        "label": "Llama 3.1 8B Instruct (FP16)",
+        "p": 9.999000099990002e-05,
+        "tv": 0.156,
+        "n": 1000,
+        "p_holm": 0.0006999300069993001
+      },
+      {
+        "label": "Llama 3.1 8B Instruct (Q4 MLX)",
+        "p": 9.999000099990002e-05,
+        "tv": 0.138,
+        "n": 1000,
+        "p_holm": 0.0006999300069993001
+      },
+      {
+        "label": "Mistral 7B Instruct (Q4 MLX)",
+        "p": 9.999000099990002e-05,
+        "tv": 0.19739478957915832,
+        "n": 998,
+        "p_holm": 0.0006999300069993001
+      },
+      {
+        "label": "Llama 3.1 70B Instruct (Q4 MLX)",
+        "p": 9.999000099990002e-05,
+        "tv": 0.05199999999999998,
+        "n": 1000,
+        "p_holm": 0.0006999300069993001
+      },
+      {
+        "label": "Qwen3 8B Instruct (FP16)",
+        "p": 9.999000099990002e-05,
+        "tv": 0.07500000000000001,
+        "n": 1000,
+        "p_holm": 0.0006999300069993001
+      },
+      {
+        "label": "Qwen3 8B Instruct (Q4 MLX)",
+        "p": 9.999000099990002e-05,
+        "tv": 0.12412412412412412,
+        "n": 999,
+        "p_holm": 0.0006999300069993001
+      },
+      {
+        "label": "Mistral 7B Instruct (FP16)",
+        "p": 0.0011998800119988001,
+        "tv": 0.05099999999999996,
+        "n": 1000,
+        "p_holm": 0.0011998800119988001
+      }
+    ]
+  },
+  "cells": [
+    {
+      "model_dir": "llama-3.1-8B-instruct",
+      "benchmark": "mmlu_pro",
+      "label": "Llama 3.1 8B Instruct (FP16)",
+      "label_safe": "Llama_3_1_8B_Instruct_FP16",
+      "cell_key": "llama-3.1-8B-instruct:mmlu_pro:Llama 3.1 8B Instruct (FP16)"
+    },
+    {
+      "model_dir": "llama-3.1-8B-instruct-mlx",
+      "benchmark": "mmlu_pro",
+      "label": "Llama 3.1 8B Instruct (Q4 MLX)",
+      "label_safe": "Llama_3_1_8B_Instruct_Q4_MLX",
+      "cell_key": "llama-3.1-8B-instruct-mlx:mmlu_pro:Llama 3.1 8B Instruct (Q4 MLX)"
+    },
+    {
+      "model_dir": "mistral-7B-instruct-mlx",
+      "benchmark": "mmlu_pro",
+      "label": "Mistral 7B Instruct (Q4 MLX)",
+      "label_safe": "Mistral_7B_Instruct_Q4_MLX",
+      "cell_key": "mistral-7B-instruct-mlx:mmlu_pro:Mistral 7B Instruct (Q4 MLX)"
+    },
+    {
+      "model_dir": "mistral-7B-instruct",
+      "benchmark": "mmlu_pro",
+      "label": "Mistral 7B Instruct (FP16)",
+      "label_safe": "Mistral_7B_Instruct_FP16",
+      "cell_key": "mistral-7B-instruct:mmlu_pro:Mistral 7B Instruct (FP16)"
+    },
+    {
+      "model_dir": "llama-3.1-70B-instruct",
+      "benchmark": "mmlu_pro",
+      "label": "Llama 3.1 70B Instruct (Q4 MLX)",
+      "label_safe": "Llama_3_1_70B_Instruct_Q4_MLX",
+      "cell_key": "llama-3.1-70B-instruct:mmlu_pro:Llama 3.1 70B Instruct (Q4 MLX)"
+    },
+    {
+      "model_dir": "qwen3-8B-instruct",
+      "benchmark": "mmlu_pro",
+      "label": "Qwen3 8B Instruct (FP16)",
+      "label_safe": "Qwen3_8B_Instruct_FP16",
+      "cell_key": "qwen3-8B-instruct:mmlu_pro:Qwen3 8B Instruct (FP16)"
+    },
+    {
+      "model_dir": "qwen3-8B-instruct-mlx",
+      "benchmark": "mmlu_pro",
+      "label": "Qwen3 8B Instruct (Q4 MLX)",
+      "label_safe": "Qwen3_8B_Instruct_Q4_MLX",
+      "cell_key": "qwen3-8B-instruct-mlx:mmlu_pro:Qwen3 8B Instruct (Q4 MLX)"
+    }
+  ]
+}

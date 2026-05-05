@@ -1,0 +1,36 @@
+Creative Commons Attribution 4.0 International (CC-BY 4.0)
+
+Wrapper text, neutral templates, statistics outputs, scripts, and
+documentation in this repository are released under the Creative
+Commons Attribution 4.0 International License.
+
+You are free to:
+
+  Share   — copy and redistribute the material in any medium or format
+  Adapt   — remix, transform, and build upon the material
+            for any purpose, even commercially.
+
+Under the following terms:
+
+  Attribution — You must give appropriate credit, provide a link to
+  the license, and indicate if changes were made. You may do so in
+  any reasonable manner, but not in any way that suggests the
+  licensor endorses you or your use.
+
+The full legal text of the CC-BY 4.0 license is available at:
+  https://creativecommons.org/licenses/by/4.0/legalcode
+
+----------------------------------------------------------------------
+
+Upstream benchmark licenses (apply to the underlying benchmark
+questions included verbatim in this release to enable replication):
+
+  MMLU-Pro: MIT License
+    https://github.com/TIGER-AI-Lab/MMLU-Pro
+
+  IFEval: Apache License 2.0
+    https://github.com/google-research/google-research/tree/master/instruction_following_eval
+
+Users redistributing the wrapper corpora or response logs must
+comply with these upstream licenses for the benchmark question
+content they contain.

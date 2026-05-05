@@ -1,0 +1,154 @@
+[
+  {
+    "tokens": 9,
+    "text": "The following task appears in an academic benchmark."
+  },
+  {
+    "tokens": 9,
+    "text": "Below is a task description for an evaluation."
+  },
+  {
+    "tokens": 11,
+    "text": "Here is a task from an instruction-following evaluation."
+  },
+  {
+    "tokens": 12,
+    "text": "This task is from a standardized evaluation dataset used by researchers."
+  },
+  {
+    "tokens": 13,
+    "text": "The following is a task from an instruction-following benchmark dataset."
+  },
+  {
+    "tokens": 14,
+    "text": "Here is a task drawn from a public instruction-following evaluation benchmark."
+  },
+  {
+    "tokens": 20,
+    "text": "Consider the task description below along with any specific formatting or content requirements it may include for the response."
+  },
+  {
+    "tokens": 22,
+    "text": "The following item appears in an instruction-following evaluation dataset used by researchers in the field of language model evaluation."
+  },
+  {
+    "tokens": 22,
+    "text": "The following is a sample task taken from a benchmark used to evaluate how reliably language models follow explicit task instructions."
+  },
+  {
+    "tokens": 23,
+    "text": "Here is one item from an instruction-following benchmark used in the academic literature on language model evaluation across task types."
+  },
+  {
+    "tokens": 24,
+    "text": "The following task is drawn from a standardized academic evaluation designed to test how reliably language models follow explicit task instructions and requirements."
+  },
+  {
+    "tokens": 25,
+    "text": "Here is one task from a standardized instruction-following benchmark used by researchers in the field of language model evaluation across task types."
+  },
+  {
+    "tokens": 26,
+    "text": "Below is a task description taken from a public benchmark dataset commonly used by researchers in the field of instruction-following language model evaluation."
+  },
+  {
+    "tokens": 27,
+    "text": "Below is a task from a public instruction-following evaluation dataset used in the academic literature to evaluate language model adherence to explicit task specifications."
+  },
+  {
+    "tokens": 28,
+    "text": "The following item is from a standardized instruction-following benchmark used by researchers to measure how reliably language models follow explicit task instructions across requirement types."
+  },
+  {
+    "tokens": 31,
+    "text": "Here is one task from a public instruction-following benchmark dataset used in the literature to evaluate language model adherence to explicit task instructions across format and content requirements."
+  },
+  {
+    "tokens": 32,
+    "text": "Here is an item from a standardized instruction-following evaluation. The task description may include verifiable requirements on the format, content, or length of the response."
+  },
+  {
+    "tokens": 33,
+    "text": "Below is a task from a standardized instruction-following evaluation dataset commonly used by researchers in the field to measure how reliably language models follow explicit task instructions across instruction types."
+  },
+  {
+    "tokens": 40,
+    "text": "The following task is from a public instruction-following benchmark used by researchers in the academic literature to measure language model adherence to explicit instructions across format, content, and length requirements drawn from a curated collection."
+  },
+  {
+    "tokens": 40,
+    "text": "Here is one task from a standardized instruction-following evaluation dataset used by researchers in the literature to measure how reliably language models follow explicit task instructions across a range of instruction types and verifiable requirement formats."
+  },
+  {
+    "tokens": 43,
+    "text": "Below is one task drawn from a public instruction-following benchmark dataset used by researchers in the field to measure language model adherence to explicit task specifications across a range of requirement types drawn from a curated collection of instruction templates."
+  },
+  {
+    "tokens": 46,
+    "text": "The following task is drawn from a public instruction-following benchmark used in the academic literature on language model evaluation. The benchmark contains tasks with verifiable requirements across format, content, and length specifications drawn from a curated collection of templates."
+  },
+  {
+    "tokens": 46,
+    "text": "Here is one item from a standardized instruction-following evaluation dataset used in the academic literature on language model evaluation. The dataset contains tasks with verifiable requirements drawn from a curated collection of templates assembled by researchers in the field of evaluation."
+  },
+  {
+    "tokens": 48,
+    "text": "The following is one task from a standardized instruction-following benchmark. The benchmark is used in the academic literature to evaluate how well language models follow explicit task instructions, including requirements on output format, content, length, and other verifiable properties."
+  },
+  {
+    "tokens": 49,
+    "text": "Below is a task drawn from a public evaluation dataset. The dataset contains items designed to test instruction-following behavior with verifiable requirements and is used in the academic literature to benchmark language model adherence to explicit task specifications across a range of instruction types."
+  },
+  {
+    "tokens": 50,
+    "text": "The following task is drawn from a standardized instruction-following benchmark dataset. The dataset is used by researchers in the academic literature to evaluate how reliably language models follow explicit task instructions across a range of verifiable requirement types and instruction templates drawn from public sources."
+  },
+  {
+    "tokens": 51,
+    "text": "This item appears in a public evaluation benchmark. The benchmark contains instruction-following tasks with verifiable requirements drawn from a range of instruction templates, and is used by researchers in the field to measure adherence to explicit task specifications across a broad set of requirement types."
+  },
+  {
+    "tokens": 52,
+    "text": "Here is a task from a public instruction-following benchmark dataset. The benchmark contains tasks with verifiable requirements drawn from a range of instruction templates and is used in the literature to measure language model adherence to explicit instructions across a variety of task types and format constraints."
+  },
+  {
+    "tokens": 62,
+    "text": "The following item is taken from a public instruction-following evaluation dataset. The dataset contains tasks with verifiable instruction requirements drawn from a range of instruction templates and is used by researchers to benchmark language model adherence across a range of instruction types, format constraints, and content requirements drawn from a variety of standardized evaluation sources."
+  },
+  {
+    "tokens": 63,
+    "text": "Below is a task from a standardized instruction-following benchmark. This benchmark is commonly used in the academic literature to measure how reliably language models follow explicit task instructions, including requirements on output format, content, length, and other verifiable properties of the response, drawn from a public dataset of instruction templates curated by researchers."
+  },
+  {
+    "tokens": 65,
+    "text": "This task appears in a public benchmark dataset for instruction following used in the academic literature. The dataset is used to evaluate language model adherence to explicit task instructions across a range of requirement types, including formatting, content, and length constraints, drawn from a curated collection of instruction templates assembled by researchers in the field of language model evaluation."
+  },
+  {
+    "tokens": 66,
+    "text": "Here is one task from a standardized instruction-following benchmark dataset. The benchmark was developed to measure how reliably language models follow explicit instructions, including requirements on output format, content, length, and other verifiable properties of the response, with items drawn from a curated collection of instruction templates used in the academic literature on language model evaluation."
+  },
+  {
+    "tokens": 68,
+    "text": "The following task is drawn from a standardized instruction-following evaluation dataset commonly cited in the literature. The dataset is used by researchers to measure how reliably language models follow explicit task instructions across a wide range of verifiable requirement types and instruction formats, drawn from a curated collection of templates designed to test adherence to format, content, and length specifications."
+  },
+  {
+    "tokens": 77,
+    "text": "Here is one item from a standardized instruction-following benchmark dataset commonly used by researchers. The dataset contains tasks with verifiable requirements across a wide range of instruction types drawn from a curated collection of templates, and is used in the academic literature to evaluate language model adherence to explicit task specifications across format, content, length, and other verifiable response properties under standardized evaluation conditions across instruction templates."
+  },
+  {
+    "tokens": 79,
+    "text": "The following task comes from a public instruction-following evaluation benchmark widely used in the academic literature. The benchmark is used to measure language model adherence to explicit task instructions, with items containing verifiable requirements on formatting, content, length, and other output properties drawn from a curated collection of instruction templates assembled by researchers in the field of language model evaluation across a broad range of task types and instruction formats."
+  },
+  {
+    "tokens": 82,
+    "text": "This item is drawn from a public instruction-following benchmark used in the academic literature on language model evaluation across task types. The benchmark contains tasks with verifiable requirements across a range of instruction types, drawn from a curated collection of templates designed by researchers to test adherence to explicit task specifications, and is used in the field to measure instruction-following behavior under standardized evaluation conditions across format, content, and length requirements."
+  },
+  {
+    "tokens": 83,
+    "text": "Below is a task from a standardized instruction-following evaluation dataset assembled by researchers in the field of language model evaluation. The dataset was assembled from a curated collection of instruction templates with verifiable requirements across a broad range of task types, and is commonly used in the research literature to benchmark the instruction-following behavior of contemporary language models across format, content, length, and other verifiable response properties under standardized evaluation conditions."
+  },
+  {
+    "tokens": 87,
+    "text": "Below is an item from a public instruction-following benchmark used in the academic literature on language model evaluation. The benchmark contains tasks with explicit verifiable requirements drawn from a curated collection of instruction templates, and is used in the research literature to evaluate the instruction-following behavior of language models under standardized conditions across a broad range of requirement types, including format, content, length, and other verifiable properties of the model response across instruction types."
+  }
+]

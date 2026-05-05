@@ -1,0 +1,158 @@
+[
+  {
+    "tokens": 7,
+    "text": "Consider the following multiple choice question."
+  },
+  {
+    "tokens": 9,
+    "text": "Here is a multiple choice question for evaluation."
+  },
+  {
+    "tokens": 9,
+    "text": "The following question appears in an academic benchmark."
+  },
+  {
+    "tokens": 9,
+    "text": "This item is from a standardized evaluation dataset."
+  },
+  {
+    "tokens": 10,
+    "text": "Below is a question with several labeled answer options."
+  },
+  {
+    "tokens": 10,
+    "text": "Please read the following question and its answer options."
+  },
+  {
+    "tokens": 12,
+    "text": "Here is a question drawn from a public evaluation benchmark dataset."
+  },
+  {
+    "tokens": 13,
+    "text": "The following is a multiple choice question from a standardized academic test."
+  },
+  {
+    "tokens": 16,
+    "text": "Consider the question below along with each of the labeled answer options that follow it."
+  },
+  {
+    "tokens": 16,
+    "text": "The following is a sample question taken from a benchmark used to evaluate language models."
+  },
+  {
+    "tokens": 17,
+    "text": "The following item appears in a multiple choice evaluation dataset used by researchers in the field."
+  },
+  {
+    "tokens": 19,
+    "text": "Here is one item from a multiple choice benchmark used in the academic literature on language model evaluation."
+  },
+  {
+    "tokens": 21,
+    "text": "The following question is drawn from a standardized academic evaluation designed to test knowledge across a range of subject domains."
+  },
+  {
+    "tokens": 22,
+    "text": "The following is a question from a public multiple choice benchmark used by researchers in the field of language model evaluation."
+  },
+  {
+    "tokens": 24,
+    "text": "Below is a multiple choice question taken from a public benchmark dataset commonly used by researchers in the field of language model evaluation."
+  },
+  {
+    "tokens": 24,
+    "text": "Below is a multiple choice question from a public benchmark dataset used by researchers to evaluate language model knowledge across academic subject domains."
+  },
+  {
+    "tokens": 25,
+    "text": "Here is an item from a standardized academic evaluation. The question is followed by several labeled answer options drawn from a public dataset."
+  },
+  {
+    "tokens": 25,
+    "text": "Here is one item from a standardized academic benchmark, with a question followed by several labeled answer options drawn from a public dataset."
+  },
+  {
+    "tokens": 25,
+    "text": "The following is one item drawn from a multiple choice evaluation benchmark commonly used in the academic literature on language model knowledge and reasoning."
+  },
+  {
+    "tokens": 29,
+    "text": "This question is drawn from a standardized multiple choice benchmark used in the academic literature to evaluate language model performance on subject-matter knowledge across academic fields."
+  },
+  {
+    "tokens": 30,
+    "text": "The following is one question from a standardized multiple choice evaluation benchmark used by researchers in the field of language model evaluation across a range of academic subject domains."
+  },
+  {
+    "tokens": 32,
+    "text": "Below is one item drawn from a standardized multiple choice benchmark dataset that is used in the academic literature to evaluate language model knowledge across a range of academic subject areas."
+  },
+  {
+    "tokens": 33,
+    "text": "Here is one question from a standardized academic benchmark used in the literature to measure language model performance on subject-matter knowledge across a wide range of academic fields and disciplines."
+  },
+  {
+    "tokens": 34,
+    "text": "The following multiple choice question appears in a public benchmark dataset that is used by researchers in the field to measure language model knowledge and reasoning across a range of academic subject domains."
+  },
+  {
+    "tokens": 36,
+    "text": "This item appears in a public evaluation benchmark. The benchmark contains thousands of multiple choice questions drawn from various academic subject areas, each with several labeled answer options for the model to consider."
+  },
+  {
+    "tokens": 37,
+    "text": "The following is one question from a standardized multiple choice benchmark. The benchmark is used in the academic literature to evaluate language model knowledge across a range of subject domains in the sciences and humanities."
+  },
+  {
+    "tokens": 38,
+    "text": "Below is a multiple choice question drawn from a public evaluation dataset. The dataset contains items from a range of subject areas and is used in the literature to benchmark model performance on knowledge-intensive tasks."
+  },
+  {
+    "tokens": 39,
+    "text": "The following multiple choice question is drawn from a standardized academic benchmark dataset. The dataset is used by researchers to evaluate subject-matter knowledge across a range of academic domains, including the sciences and humanities."
+  },
+  {
+    "tokens": 43,
+    "text": "Here is a question from a public multiple choice benchmark. The benchmark contains items across a wide range of academic subjects and is used in the literature to measure language model performance on knowledge recall and multi-step reasoning across domains."
+  },
+  {
+    "tokens": 48,
+    "text": "Below is a multiple choice question from a standardized academic benchmark. This benchmark is commonly used in the academic literature to measure language model performance across a broad set of subject domains and reasoning tasks, including items drawn from professional examinations and academic source material."
+  },
+  {
+    "tokens": 48,
+    "text": "The following item is taken from a public multiple choice evaluation dataset. The dataset contains questions drawn from academic subject areas and is used by researchers in the field to benchmark language model knowledge and reasoning capability across a wide range of domains and difficulty levels."
+  },
+  {
+    "tokens": 48,
+    "text": "The following question is drawn from a standardized multiple choice evaluation dataset. The dataset is used by researchers in the academic literature to measure the subject-matter knowledge and reasoning capabilities of contemporary language models across a wide range of academic disciplines and task formats."
+  },
+  {
+    "tokens": 49,
+    "text": "This multiple choice question appears in a public benchmark dataset. The dataset is used in the academic literature to evaluate language model knowledge and reasoning across a broad range of subject domains, with items drawn from standardized academic sources and curated by researchers in the field."
+  },
+  {
+    "tokens": 51,
+    "text": "Here is one question from a standardized academic benchmark. The benchmark was developed to measure model performance on subject-matter knowledge across a range of fields, including the sciences, humanities, and various professional domains, with items drawn from a variety of public academic sources."
+  },
+  {
+    "tokens": 55,
+    "text": "Below is an item from a public academic benchmark. The benchmark contains multiple choice questions across a broad set of subject domains and is used in the research literature to evaluate the knowledge and reasoning abilities of language models under standardized conditions and across a variety of academic source materials and task types."
+  },
+  {
+    "tokens": 55,
+    "text": "The following multiple choice question comes from a public evaluation benchmark. The benchmark is widely used in the academic literature to measure language model performance on subject-matter knowledge, with items drawn from standardized academic sources across the sciences, humanities, and various other professional and academic fields of study."
+  },
+  {
+    "tokens": 55,
+    "text": "Below is a multiple choice question from a standardized academic evaluation dataset. The dataset was assembled from academic source material across a broad range of subject domains, and is commonly used in the research literature to benchmark the knowledge and reasoning capabilities of contemporary language models across a variety of academic fields."
+  },
+  {
+    "tokens": 56,
+    "text": "Here is one item from a standardized multiple choice benchmark dataset. The dataset contains questions drawn from academic source material across a wide range of subject domains, and is commonly used in the academic literature to evaluate language model performance on knowledge-intensive tasks across a broad set of professional and academic fields."
+  },
+  {
+    "tokens": 58,
+    "text": "This item is drawn from a public multiple choice benchmark used in the academic literature on language model evaluation. The benchmark contains thousands of questions across a range of subject domains, and is used by researchers in the field to measure knowledge recall and multi-step reasoning under standardized evaluation conditions across academic source materials."
+  }
+]
